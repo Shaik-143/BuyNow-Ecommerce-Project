@@ -31,8 +31,8 @@ public class DataInitializationComponent implements CommandLineRunner {
         if (userRepository.findByEmail(adminUsername)==null) {
             User adminUser = new User();
 
-            adminUser.setPassword(passwordEncoder.encode("codewithzosh"));
-            adminUser.setFullName("Zosh");
+            adminUser.setPassword(passwordEncoder.encode("BuyNow"));
+            adminUser.setFullName("BuyNow");
             adminUser.setEmail(adminUsername);
             adminUser.setRole(USER_ROLE.ROLE_ADMIN);
             //User admin=userRepository.save(adminUser);
